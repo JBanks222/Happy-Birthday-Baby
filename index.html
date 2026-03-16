@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ME LUV YOU BIRTHDAY GYAL!</title>
+  <meta name="description" content="ME LUV YOU BIRTHDAY GYAL!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ME LUV YOU BIRTHDAY GYAL!" />
+  <meta property="og:description" content="ME LUV YOU BIRTHDAY GYAL!" />
+  <meta property="og:image" content="assets/crying-sticker.jpeg" />
+  <meta property="og:image:alt" content="Crying celebration sticker" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ME LUV YOU BIRTHDAY GYAL!" />
+  <meta name="twitter:description" content="ME LUV YOU BIRTHDAY GYAL!" />
+  <meta name="twitter:image" content="assets/crying-sticker.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;600;700&family=Tangerine:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+  <main class="stage">
+    <section class="envelope-wrap" id="envelopeWrap" aria-label="Birthday envelope">
+      <div class="envelope">
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="envelope-front" aria-hidden="true"></div>
+        <button class="seal" id="openCardButton" type="button" aria-label="Open birthday card">
+          To Jamila
+        </button>
+      </div>
+    </section>
+
+    <section class="card-book" id="cardBook" aria-label="Opened birthday card">
+      <div class="card-spread">
+        <article class="page page-left">
+          <p class="kicker">For The Birthday Queen</p>
+          <h1>Happy Birthday, Jamila</h1>
+          <p class="message">
+            Jamila, today is all about you. May Maa Kali bless your year with fearless confidence,
+            deep peace, and the kind of joy that follows you everywhere.
+          </p>
+          <p class="love-line">
+            You are the calm in chaos, the laugh in hard days, and the light that makes everything feel possible.
+          </p>
+
+          <div class="jamila-traits" aria-label="What we love about Jamila">
+            <span>Kind Heart</span>
+            <span>Beautiful Smile</span>
+            <span>Brilliant Mind</span>
+            <span>Fierce Spirit</span>
+          </div>
+
+          <div class="mandala-wrap" aria-hidden="true">
+            <div class="mandala-ring ring-a"></div>
+            <div class="mandala-ring ring-b"></div>
+            <div class="mandala-core">ॐ</div>
+          </div>
+          <p class="script-note">With all my love, always your biggest fan.</p>
+        </article>
+
+        <article class="page page-right">
+          <div class="name-top">
+            <h2>Jamila In Lights</h2>
+            <p class="name-hint">Tap the confetti name below</p>
+          </div>
+          <p class="caption">
+            Tap the confetti letters spelling JAMILA to burst the celebration across your card.
+          </p>
+
+          <div class="wish-box" aria-label="Birthday wishes for Jamila">
+            <p class="wish-title">Birthday Wishes For You</p>
+            <p class="wish-line">More laughter than stress.</p>
+            <p class="wish-line">More adventures than doubts.</p>
+            <p class="wish-line">More love than you can measure.</p>
+          </div>
+
+          <img
+            src="assets/crying-sticker.jpeg"
+            alt="Crying celebration sticker"
+            class="page-sticker"
+            loading="lazy"
+            decoding="async"
+          />
+        </article>
+
+        <canvas id="cardParticleCanvas" class="card-particles" aria-label="Jamila name particle attraction"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <audio id="confettiAudio" preload="auto">
+    <source src="assets/confetti.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
